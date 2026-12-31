@@ -18,3 +18,7 @@ Turn off before flying, as it seems to completely break any steering controls.
 3. Open Cheat Engine and attach it to the game process.
 4. Load the provided `.CT` script.
 5. Activate the script once out of the menu and enjoy the modified FOV.
+
+## Without Cheat Engine
+
+[`standalone/`](standalone) has a DLL version with hotkeys, controller support and saved settings.
